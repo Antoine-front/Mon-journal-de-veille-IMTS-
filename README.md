@@ -10,6 +10,11 @@ https://top10.owasp.org/2025/A05_2025-Injection/
 **Ce que j'ai appris :**
 Une vulnérabilité d'injection est une faille d'application qui permet d'envoyer une entrée d'utilisateur non fiable à un interprète (par exemple, un navigateur, une base de données, la ligne de commande) et amène l'interpréteur à exécuter des parties de cette entrée en tant que commandes. 
 
+L'injection : c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript)
+
+
+Le XSS : est une forme, dans le navigateur.
+
 
 ## 20 nov 2026 - Veille sur l'évolution de Javascript
 
