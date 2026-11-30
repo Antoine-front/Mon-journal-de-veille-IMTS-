@@ -1,22 +1,31 @@
 
 # Mon journal de veille
 
+
+## 27 (30) nov 2026 - Veille sur L’injection et le XSS 
+
+**Sources :**
+https://top10.owasp.org/2025/A05_2025-Injection/
+
+**Ce que j'ai appris :**
+Une vulnérabilité d'injection est une faille d'application qui permet d'envoyer une entrée d'utilisateur non fiable à un interprète (par exemple, un navigateur, une base de données, la ligne de commande) et amène l'interpréteur à exécuter des parties de cette entrée en tant que commandes. 
+
+
 ## 20 nov 2026 - Veille sur l'évolution de Javascript
 
 **Sources :**
 https://tc39.es/fr/ => site du site
 https://tc39.es/process-document/ => site des étapes de son fonctionnement
 
-**Ce que j'ai appris**
+**Ce que j'ai appris :**
 
 Qui : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
 
 
 Comment : Les changements apportés à la langue sont développés par le biais d'un processus qui fournit des directives pour faire évoluer un ajout d'une idée à une fonctionnalité entièrement spécifiée, avec des tests d'acceptation et plusieurs implémentations. Il y a six étapes: une étape de paille et cinq étapes de maturité. Le comité doit approuver des propositions de progression à chaque étape. 
 
-**Ce que j'ai appris**
+**Ce que j'ai appris :**
 Car ça permet de savoir qui vérifie le langage que nous utilisons quotidiennement.
-
 
 
 ## 13 nov 2026 - Veille sur le mot Baseline
