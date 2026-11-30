@@ -8,7 +8,9 @@ https://tc39.es/fr/ => site du site
 https://tc39.es/process-document/ => site des étapes de son fonctionnement
 
 **Ce que j'ai appris**
+
 Qui : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
+
 
 Comment : Les changements apportés à la langue sont développés par le biais d'un processus qui fournit des directives pour faire évoluer un ajout d'une idée à une fonctionnalité entièrement spécifiée, avec des tests d'acceptation et plusieurs implémentations. Il y a six étapes: une étape de paille et cinq étapes de maturité. Le comité doit approuver des propositions de progression à chaque étape. 
 
@@ -25,8 +27,11 @@ https://developer.mozilla.org/fr/docs/Glossary/Baseline
 **Description :**
 Baseline identifie la disponibilité des fonctionnalités de la plateforme web dans les principaux navigateurs, y compris les API, les propriétés CSS et la syntaxe JavaScript. Baseline décrit les fonctionnalités web comme étant soit largement disponibles, soit nouvellement disponibles. Les fonctionnalités qui ne répondent pas aux critères Baseline sont considérées comme ayant une disponibilité limitée.
 
+
 l'ANCIENNE : Les fonctionnalités indiquées comme largement disponibles bénéficient d'un historique de prise en charge cohérent dans chacun des navigateurs Baseline depuis au moins 2,5 ans.
-LA NOUVELLE : Les fonctionnalités indiquées comme nouvellement disponibles fonctionnent au moins dans la dernière version stable de chacun des navigateurs Baseline, mais peuvent ne pas fonctionner avec des navigateurs ou appareils plus anciens.
+
+
+LA NOUVELLE :Les fonctionnalités indiquées comme nouvellement disponibles fonctionnent au moins dans la dernière version stable de chacun des navigateurs Baseline, mais peuvent ne pas fonctionner avec des navigateurs ou appareils plus anciens.
 
 **Pourquoi c'est utile pour un développeur**
 Pour voir la conptabilité de notre site avec les navigateurs.
