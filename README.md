@@ -23,6 +23,11 @@ L'injection : c’est une donnée envoyée par l’utilisateur qui est interpré
 
 Le XSS : est une forme, dans le navigateur.
 
+**Pourquoi c'est utile pour un développeur web :** 
+c'est utile pour eviter des failles de securité si un champ se transforme en interpretateur de commande suite a une saisie executant un code malveillant.
+
+**Ce que je vais faire ou vérifier :** 
+suivre les conseils de l'owasp, clarifier et filtrer les donees entrees sur des sites ou application.
 
 ## 20 nov 2026 - Veille sur l'évolution de Javascript
 
