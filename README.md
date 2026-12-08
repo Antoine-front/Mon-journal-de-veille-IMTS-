@@ -1,6 +1,10 @@
 
 # Mon journal de veille
 
+## 4 déc 2026 - Veille sur les données stockés du navigateur
+
+**Ce que j'ai appris :**
+Il ne faut pas ranger d’informations sensibles ni d’identifiant de session (Do not store session identifiers in local storage). Une seule faille XSS permet de lire tout son contenu, et de le modifier. Il ne faut pas considérer ce que nous relisons comme fiable (à rappeler en semaine 10, quand les favoris seront relus depuis le navigateur). Privilégier sessionStorage si la persistance n’est pas nécessaire.
 
 ## 27 (30) nov 2026 - Veille sur L’injection et le XSS 
 
@@ -48,7 +52,7 @@ l'ANCIENNE : Les fonctionnalités indiquées comme largement disponibles bénéf
 LA NOUVELLE :Les fonctionnalités indiquées comme nouvellement disponibles fonctionnent au moins dans la dernière version stable de chacun des navigateurs Baseline, mais peuvent ne pas fonctionner avec des navigateurs ou appareils plus anciens.
 
 **Pourquoi c'est utile pour un développeur**
-Pour voir la conptabilité de notre site avec les navigateurs.
+Pour voir la comptabilité de notre site avec les navigateurs.
 
 
 ## 30 oct 2026 - Veille sur les mots de passe
