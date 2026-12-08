@@ -39,13 +39,14 @@ https://tc39.es/process-document/ => site des étapes de son fonctionnement
 
 Qui : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
 
+
+Comment : Les changements apportés à la langue sont développés par le biais d'un processus qui fournit des directives pour faire évoluer un ajout d'une idée à une fonctionnalité entièrement spécifiée, avec des tests d'acceptation et plusieurs implémentations. Il y a six étapes: une étape de paille et cinq étapes de maturité. Le comité doit approuver des propositions de progression à chaque étape. 
+
 **Pourquoi c'est utile pour un développeur web :** 
 Si un développeur peut écrire nos propres fonctions, nous étudions et nous facilitons le travail avec les fonctions régulièrement utilisées.
 
 **Ce que je vais faire ou vérifier :** 
 Je dois apporofondir les exemples de nouvelles fonctions crées, et lire la documentation corellée au fonctions mis en place par les développeurs pour savoir si l'on souhaite l'intégrer dans nos bibliothèques.
-
-Comment : Les changements apportés à la langue sont développés par le biais d'un processus qui fournit des directives pour faire évoluer un ajout d'une idée à une fonctionnalité entièrement spécifiée, avec des tests d'acceptation et plusieurs implémentations. Il y a six étapes: une étape de paille et cinq étapes de maturité. Le comité doit approuver des propositions de progression à chaque étape. 
 
 **Ce que j'ai appris :**
 Car ça permet de savoir qui vérifie le langage que nous utilisons quotidiennement.
