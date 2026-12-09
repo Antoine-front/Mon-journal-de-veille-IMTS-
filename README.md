@@ -10,7 +10,7 @@ https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
 **Ce que j'ai appris :**
 Il ne faut pas ranger d’informations sensibles ni d’identifiant de session (Do not store session identifiers in local storage). Une seule faille XSS permet de lire tout son contenu, et de le modifier. Il ne faut pas considérer ce que nous relisons comme fiable (à rappeler en semaine 10, quand les favoris seront relus depuis le navigateur). Privilégier sessionStorage si la persistance n’est pas nécessaire.
 
-## 27 (30) nov 2026 - Veille sur L’injection et le XSS 
+## 30 nov 2026 - Veille sur L’injection et le XSS 
 
 **Sources :**
 https://top10.owasp.org/2025/A05_2025-Injection/
