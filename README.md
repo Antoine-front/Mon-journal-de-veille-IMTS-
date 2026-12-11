@@ -1,6 +1,25 @@
 
 # Mon journal de veille
 
+## 11 dec 2026 - Avis de sécurité du CERT-FR d'un navigateur web
+
+**Sources :**
+https://www.hot-fix.fr/des-vulnerabilites-dans-google-chrome-le-cert-fr-recommande-2026-12-02/
+
+Le probleme : Le CERT-FR signale la découverte de multiples vulnérabilités dans Google Chrome. D'après le résumé, ces failles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Il est donc important de prendre ces alertes au sérieux.
+
+**Ce que j'ai appris :** 
+Ces failles affectent spécifiquement les utilisateurs de Google Chrome Extended Stable. Il s'agit des versions antérieures à 156.0.8078.129, que ce soit sur les systèmes Windows ou sur les systèmes Mac.
+
+Pour sécuriser votre installation, nous vous recommandons de suivre ces étapes :
+
+    - Vérifiez immédiatement la version de votre navigateur.
+    - Consultez le bulletin de sécurité de l'éditeur pour obtenir les correctifs nécessaires.
+    - Assurez-vous que Google Chrome est bien mis à jour pour bénéficier des correctifs.
+
+**Pourquoi c'est utile pour un développeur web :** 
+Cela nous permet de verifier les potentiels vulnérabilités des navigateurs que nous utilisons
+
 ## 4 déc 2026 - Veille sur les données stockés du navigateur
 
 **Sources :**
