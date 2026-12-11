@@ -13,12 +13,15 @@ Ces failles affectent spécifiquement les utilisateurs de Google Chrome Extended
 
 Pour sécuriser votre installation, nous vous recommandons de suivre ces étapes :
 
-    - Vérifiez immédiatement la version de votre navigateur.
-    - Consultez le bulletin de sécurité de l'éditeur pour obtenir les correctifs nécessaires.
-    - Assurez-vous que Google Chrome est bien mis à jour pour bénéficier des correctifs.
+- Vérifiez immédiatement la version de votre navigateur.
+- Consultez le bulletin de sécurité de l'éditeur pour obtenir les correctifs nécessaires.
+- Assurez-vous que Google Chrome est bien mis à jour pour bénéficier des correctifs.
 
 **Pourquoi c'est utile pour un développeur web :** 
 Cela nous permet de verifier les potentiels vulnérabilités des navigateurs que nous utilisons
+
+**Ce que je vais faire ou vérifier :** 
+Vérifier les dernières alertes de sécurité sur le site de CERT-FR.
 
 ## 4 déc 2026 - Veille sur les données stockés du navigateur
 
