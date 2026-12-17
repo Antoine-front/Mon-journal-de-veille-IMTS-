@@ -1,7 +1,7 @@
 
 # Mon journal de veille
 
-## 11 dec 2026 - Avis de sécurité du CERT-FR d'un navigateur web
+## 11/12/2026 - Avis de sécurité du CERT-FR d'un navigateur web
 
 **Sources :**
 https://www.hot-fix.fr/des-vulnerabilites-dans-google-chrome-le-cert-fr-recommande-2026-12-02/
@@ -23,7 +23,7 @@ Cela nous permet de verifier les potentiels vulnérabilités des navigateurs que
 **Ce que je vais faire ou vérifier :** 
 Vérifier les dernières alertes de sécurité sur le site de CERT-FR.
 
-## 4 déc 2026 - Veille sur les données stockés du navigateur
+## 4/12/2026 - Veille sur les données stockés du navigateur
 
 **Sources :**
 https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
@@ -32,7 +32,7 @@ https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
 **Ce que j'ai appris :**
 Il ne faut pas ranger d’informations sensibles ni d’identifiant de session (Do not store session identifiers in local storage). Une seule faille XSS permet de lire tout son contenu, et de le modifier. Il ne faut pas considérer ce que nous relisons comme fiable (à rappeler en semaine 10, quand les favoris seront relus depuis le navigateur). Privilégier sessionStorage si la persistance n’est pas nécessaire.
 
-## 30 nov 2026 - Veille sur L’injection et le XSS 
+## 30/11/2026 - Veille sur L’injection et le XSS 
 
 **Sources :**
 https://top10.owasp.org/2025/A05_2025-Injection/
@@ -51,7 +51,7 @@ c'est utile pour éviter des failles de securité si un champ se transforme en i
 **Ce que je vais faire ou vérifier :** 
 suivre les conseils de l'owasp, clarifier et filtrer les données entrées sur des sites ou application.
 
-## 20 nov 2026 - Veille sur l'évolution de Javascript
+## 20/11/2026 - Veille sur l'évolution de Javascript
 
 **Sources :**
 https://tc39.es/fr/ => site
@@ -74,7 +74,7 @@ Je dois apporofondir les exemples de nouvelles fonctions crées, et lire la docu
 Car ça permet de savoir qui vérifie le langage que nous utilisons quotidiennement.
 
 
-## 13 nov 2026 - Veille sur le mot Baseline
+## 13/11/2026 - Veille sur le mot Baseline
 
 **Sources :**
 https://developer.mozilla.org/fr/docs/Glossary/Baseline
@@ -92,7 +92,7 @@ LA NOUVELLE :Les fonctionnalités indiquées comme nouvellement disponibles fonc
 Pour voir la comptabilité de notre site avec les navigateurs.
 
 
-## 30 oct 2026 - Veille sur les mots de passe
+## 30/10/2026 - Veille sur les mots de passe
 
 **Sources :**
 https://www.cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite Site de la "CNIL", pour maitriser sa sécurité.
