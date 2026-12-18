@@ -1,6 +1,18 @@
 
 # Mon journal de veille
 
+## 18/12/2026 - Les versions de Node.js : que veut dire LTS ?
+
+**Source :**
+https://nodejs.org/en/about/eol
+
+**Ce que j'ai appris :**
+Les versions majeures de Node.js entrent dans le statut de version actuelle pendant six mois » . Une version LTS « garantit généralement que les bugs critiques seront corrigés pendant un total de 30 mois » ; « Les applications de production ne doivent utiliser que les versions Active LTS ou Maintenance LTS » (OpenJS Foundation, s. d.-c). Dans le tableau, la v24 (Krypton) est LTS, comme la v22 et la v26 ; la v20 est EOL. Attention : la colonne du tableau s’appelle Dernière mise à jour ; elle ne donne pas une date de fin de support, ne la faites pas lire comme telle.
+
+
+**LTS :** désigne le plus souvent un Long-Term Support (version logicielle maintenue sur une longue durée, généralement au moins deux ans, avec surtout des correctifs de bugs et de sécurité).
+
+
 ## 11/12/2026 - Avis de sécurité du CERT-FR d'un navigateur web
 
 **Sources :**
